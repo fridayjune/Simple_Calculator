@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Simple Calculator</string>
+    <string name="app_subtitle">Enter two numbers and select an operation</string>
+
+    <!-- Input Hints -->
+    <string name="hint_operand1">Operand 1</string>
+    <string name="hint_operand2">Operand 2</string>
+    <string name="hint_operation">Select Operation</string>
+
+    <!-- Button -->
+    <string name="btn_calculate">Calculate</string>
+
+    <!-- Result -->
+    <string name="label_result">Result</string>
+    <string name="default_result">-</string>
+
+    <!-- Operation Options -->
+    <string-array name="operation_options">
+        <item>Add (+)</item>
+        <item>Subtract (−)</item>
+        <item>Multiply (×)</item>
+        <item>Divide (÷)</item>
+    </string-array>
+
+    <!-- Error Messages -->
+    <string name="error_empty_operand">Please enter a number</string>
+    <string name="error_invalid_number">Invalid number format</string>
+    <string name="error_select_operation">Please select an operation</string>
+    <string name="error_divide_by_zero">Error: Cannot divide by zero!</string>
+</resources>
