@@ -1,4 +1,3 @@
-
 # Simple Calculator
 
 A basic Kotlin-based Android calculator application with standard arithmetic operations.
